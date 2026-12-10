@@ -20184,6 +20184,7 @@
   {
     "id": 1364,
     "question": "다음 2D 심초음파검사의 단면도는?",
+    "image_path": "images/이68.png",
     "type": "multiple_choice",
     "answer": "3",
     "explanation": "",
@@ -20194,8 +20195,7 @@
       "4. 복장뼈단축",
       "5. 복장뼈짧은축"
     ],
-    "subject": "심초음파",
-    "image_path": "images/이68.png"
+    "subject": "심초음파"
   },
   {
     "id": 1365,
